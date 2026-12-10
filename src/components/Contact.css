@@ -1,7 +1,6 @@
 .contact {
-  background: #f1e9de;
+  background: var(--color-bg-alt);
 }
-
 .contact__card {
   max-width: 720px;
   margin: 0 auto;

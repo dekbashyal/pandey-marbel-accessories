@@ -27,7 +27,7 @@
 }
 .hero h1 {
   font-size: clamp(2.4rem, 8vw, 4rem);
-  color: #fc2a00;
+  color: #ec8dff;
 }
 .hero__tagline {
   font-size: 1.15rem;

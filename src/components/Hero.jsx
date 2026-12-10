@@ -1,4 +1,4 @@
-import heroImg from '../assets/images/hero-curtains.webp'
+import heroImg from '../assets/images/hero-tiles.webp'
 import { site } from '../data/content'
 import './Hero.css'
 

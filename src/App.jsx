@@ -3,7 +3,7 @@ import Hero from './components/Hero'
 import Offer from './components/Offer'
 import About from './components/About'
 import Gallery from './components/Gallery'
-import Team from './components/Team'
+// import Team from './components/Team'
 import Location from './components/Location'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -20,7 +20,7 @@ function App() {
         <Offer />
         <About />
         <Gallery />
-        <Team />
+        {/* <Team /> */}
         <Location />
         {/* <Contact /> */}
       </main>

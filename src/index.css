@@ -1,5 +1,6 @@
 :root {
-  --color-primary: #b3202a;
+--color-primary: #8a6a3d;
+  --color-bg-alt: #ecebe6;
   --color-secondary: #1f3a93;
   --color-bg: #faf6f0;
   --color-surface: #ffffff;
@@ -69,7 +70,7 @@ h3 {
   color: #fff;
 }
 .btn--primary:hover {
-  background: #8f1921;
+  background: #6f542f;
 }
 .btn--ghost {
   border: 2px solid #fff;

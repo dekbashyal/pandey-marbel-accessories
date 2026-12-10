@@ -10,13 +10,13 @@ function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title="Get in touch"
-          subtitle="Call or message us to ask about availability or visit the store."
+          subtitle="Call or message us about tiles, granite, sanitary ware or fittings, or visit the showroom in Bairiya."
         />
 
         <div className="contact__card">
           <div className="contact__actions">
             <a href={`tel:${contact.phone}`} className="btn btn--primary">
-              Call {contact.phone}
+              Call {contact.phoneDisplay}
             </a>
             <a
               href={`https://wa.me/${contact.whatsapp}`}
@@ -26,9 +26,11 @@ function Contact() {
             >
               WhatsApp
             </a>
-            <a href={`mailto:${contact.email}`} className="btn btn--outline">
-              Email us
-            </a>
+            {contact.email && (
+              <a href={`mailto:${contact.email}`} className="btn btn--outline">
+                Email us
+              </a>
+            )}
           </div>
 
           <div className="contact__divider">
@@ -38,12 +40,7 @@ function Contact() {
           <ul className="contact__social">
             {contact.social.map((s) => (
               <li key={s.label}>
-                <a
-                  href={s.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  onClick={(e) => s.href === '#' && e.preventDefault()}
-                >
+                <a href={s.href} target="_blank" rel="noreferrer">
                   <SocialIcon name={s.icon} />
                   {s.label}
                 </a>
