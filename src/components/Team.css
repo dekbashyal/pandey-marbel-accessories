@@ -1,0 +1,94 @@
+.team {
+  background: #f1e9de;
+}
+
+.team__grid {
+  --gap: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
+}
+
+.team__card {
+  position: relative;
+  flex: 0 1 calc((100% - 2 * var(--gap)) / 3);
+  min-height: 340px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.team__img,
+.team__fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.6s ease;
+}
+.team__fallback {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-primary));
+}
+.team__card:hover .team__img,
+.team__card:hover .team__fallback {
+  transform: scale(1.08);
+}
+
+.team__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 15, 25, 0.88) 0%, rgba(15, 15, 25, 0.2) 55%, transparent 100%);
+}
+
+.team__body {
+  position: relative;
+  padding: 1.5rem;
+}
+.team__body h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.4rem;
+}
+.team__body h3::after {
+  content: '';
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-top: 0.5rem;
+  background: var(--color-primary);
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+.team__card:hover h3::after {
+  width: 64px;
+}
+.team__role {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(4px);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .team__card {
+    flex-basis: calc((100% - var(--gap)) / 2);
+  }
+}
+@media (max-width: 560px) {
+  .team__card {
+    flex-basis: 100%;
+    min-height: 280px;
+  }
+}

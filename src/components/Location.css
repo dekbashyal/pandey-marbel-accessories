@@ -1,0 +1,33 @@
+/* Location.css */
+.location__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+.location__info h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+.location__info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+.location__info li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.location__map {
+  width: 100%;
+  min-height: 380px;
+  border-radius: var(--radius);
+}
+@media (max-width: 768px) {
+  .location__grid {
+    grid-template-columns: 1fr;
+  }
+}

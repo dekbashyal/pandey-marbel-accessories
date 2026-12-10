@@ -1,0 +1,41 @@
+.hero {
+  position: relative;
+  min-height: calc(100vh - var(--header-h));
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(20, 20, 30, 0.82), rgba(20, 20, 30, 0.35));
+}
+.hero .container {
+  position: relative;
+}
+.hero__text {
+  max-width: 38rem;
+}
+.hero__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+  margin: 0 0 1rem;
+  opacity: 0.85;
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 8vw, 4rem);
+  color: #fc2a00;
+}
+.hero__tagline {
+  font-size: 1.15rem;
+  margin: 0 0 2rem;
+  opacity: 0.92;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
