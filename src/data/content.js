@@ -8,6 +8,11 @@ import offerKitchen from '../assets/images/offer-kitchen.webp'
 import offerAccessories from '../assets/images/bath-access.webp'
 import shop_face from '../assets/images/shop_face.webp'
 import essentials from '../assets/images/essentials.webp'
+import Tile1 from '../assets/images/tile1.webp'
+import Tile2 from '../assets/images/tile2.webp'
+import Tile3 from '../assets/images/tile3.webp'
+import Tile4 from '../assets/images/tile4.webp'
+
 
 export const site = {
   name: 'Pandey Marble Tiles, Sanitary & Accessories',
@@ -57,6 +62,10 @@ export const gallery = [
   { src: offerFittings, alt: 'Chrome basin tap in front of patterned wall tiles' },
   { src: offerKitchen, alt: 'Kitchen chimneys, hobs and water heaters on display' },
   { src: shop_face, alt: 'Front of the Pandey Marble showroom with signage and display windows' },
+  { src: Tile1, alt: 'Wall of floor tile designs on display in the showroom' },
+  { src: Tile2, alt: 'Wall of floor tile designs on display in the showroom' },
+  { src: Tile3, alt: 'Wall of floor tile designs on display in the showroom' },
+  { src: Tile4, alt: 'Wall of floor tile designs on display in the showroom' },
 ]
 
 export const map = {
